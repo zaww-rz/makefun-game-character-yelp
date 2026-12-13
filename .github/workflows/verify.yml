@@ -9,4 +9,7 @@ jobs:
         with:
           python-version: '3.13'
       - name: Run entry
-        run: mkdir -p output && python3 main.py; echo done
+        run: |
+          sudo mkdir -p /output
+          sudo chmod 777 /output
+          mkdir -p output && python3 main.py; echo done
